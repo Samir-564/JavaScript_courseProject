@@ -1,0 +1,5 @@
+[
+  { "id": "simple", "name": "Simple (loose bunch)", "multiplier": 1 },
+  { "id": "medium", "name": "Medium (layered)", "multiplier": 1.25 },
+  { "id": "complex", "name": "Complex (designer)", "multiplier": 1.5 }
+]

@@ -1,0 +1,80 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.header {
+  position: relative;
+  z-index: 10;
+  flex: none;
+  height: $slider-height;
+  background: $color-dark;
+  color: $color-surface;
+
+  &__bar {
+    position: absolute;
+    inset: 0 0 auto;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 $space-md;
+    background: $color-overlay;
+  }
+
+  &__logo {
+    padding: $space-sm 0;
+    color: $color-surface;
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  &__burger {
+    display: none;
+    width: 44px;
+    height: 44px;
+    border: 1px solid rgb(255 255 255 / 60%);
+    border-radius: $radius;
+    background: transparent;
+    color: $color-surface;
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+}
+
+.main {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.content {
+  flex: 1;
+  min-height: 0;
+  padding: $space-lg $space-xl;
+  overflow-y: auto;
+}
+
+.footer {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  gap: $space-xs $space-lg;
+  justify-content: space-between;
+  padding: $space-sm $space-md;
+  background: $color-dark;
+  color: #ddd;
+  font-size: 0.85rem;
+
+  &__item {
+    margin: 0;
+  }
+}

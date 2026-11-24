@@ -1,0 +1,49 @@
+@use "variables" as *;
+
+.nav {
+  display: block;
+}
+
+.menu {
+  display: flex;
+  flex-direction: row;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  &__item--top + &__item--top {
+    border-left: 1px solid rgb(255 255 255 / 50%);
+  }
+
+  &__item {
+    position: relative;
+
+    &:hover > .menu__submenu,
+    &:focus-within > .menu__submenu {
+      display: block;
+    }
+  }
+
+  &__link {
+    display: block;
+    padding: $space-sm $space-md;
+    color: $color-surface;
+    text-decoration: none;
+
+    &:hover,
+    &--active {
+      background: $color-primary;
+    }
+  }
+
+  &__submenu {
+    position: absolute;
+    inset: 100% auto auto 0;
+    display: none;
+    min-width: 160px;
+    margin: 0;
+    padding: 0;
+    background: rgb(0 0 0 / 88%);
+    list-style: none;
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Bloom House",
+  "tagline": "Fresh flowers and handmade bouquets",
+  "description": "Bloom House is a small family florist shop. We buy fresh flowers every morning and make bouquets by hand. You can choose a ready-made bouquet or create your own.",
+  "services": [
+    "Ready-made bouquets",
+    "Custom bouquets",
+    "Wedding and event flowers",
+    "Same-day delivery in the city"
+  ],
+  "address": "Little Saint James, USA",
+  "phone": "+1 500 100 10",
+  "email": "littlestjeff01@gmail.com",
+  "hours": "Mon-Sat 09:00-19:00, Sun 10:00-16:00",
+  "mapUrl": "https://www.google.com/maps/embed?pb=!1m10!1m8!1m3!1d4806.223938375831!2d-64.82586132376863!3d18.300323378348796!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sus!4v1795417512220!5m2!1sen!2sus"
+}

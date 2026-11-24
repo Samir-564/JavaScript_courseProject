@@ -1,0 +1,43 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: $space-md;
+}
+
+.card {
+  @include card;
+
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+
+  &__image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+  }
+
+  &__body {
+    padding: $space-md;
+  }
+
+  &__title {
+    margin: 0 0 $space-xs;
+    font-size: 1.1rem;
+  }
+
+  &__meta {
+    margin: 0 0 $space-sm;
+    color: $color-muted;
+    font-size: 0.9rem;
+  }
+
+  &__price {
+    margin: 0;
+    color: $color-primary;
+    font-weight: 700;
+  }
+}

@@ -1,0 +1,28 @@
+@use "variables" as *;
+
+.breadcrumbs {
+  flex: none;
+  padding: $space-sm $space-md;
+  border-bottom: 1px solid $color-border;
+  background: $color-surface;
+  font-size: 0.9rem;
+
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-sm;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__item + &__item::before {
+    content: "/";
+    margin-right: $space-sm;
+    color: $color-muted;
+  }
+
+  &__current {
+    color: $color-muted;
+  }
+}

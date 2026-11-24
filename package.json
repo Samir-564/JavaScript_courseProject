@@ -2,6 +2,36 @@
   "scripts": {
     "postinstall": "cd ./test && npm i || true",
     "test": "cd ./test && npm run test",
-    "build": "echo \"Dummy build script for Autocode\""
+    "build": "echo \"Dummy build script for Autocode\"",
+    "compile": "sass --no-source-map src/styles:src/dist && sass --no-source-map --style=compressed src/styles/style.scss:src/dist/style.min.css src/styles/mobile.scss:src/dist/mobile.min.css",
+    "watch": "sass --no-source-map --watch src/styles:src/dist",
+    "start": "npm run compile && http-server src -p 8080 -c-1",
+    "lint": "eslint src unit-tests && stylelint \"src/styles/**/*.scss\"",
+    "lint:fix": "eslint src unit-tests --fix && stylelint \"src/styles/**/*.scss\" --fix",
+    "test:unit": "jest"
+  },
+  "jest": {
+    "testEnvironment": "jsdom",
+    "roots": [
+      "<rootDir>/unit-tests"
+    ],
+    "collectCoverageFrom": [
+      "src/js/**/*.js",
+      "!src/js/main.js"
+    ]
+  },
+  "devDependencies": {
+    "@babel/core": "^8.1.3",
+    "@babel/preset-env": "^8.0.7",
+    "@eslint/js": "^10.0.1",
+    "babel-jest": "^30.5.2",
+    "eslint": "^10.15.0",
+    "globals": "^17.14.0",
+    "http-server": "^14.1.1",
+    "jest": "^30.5.2",
+    "jest-environment-jsdom": "^30.5.2",
+    "sass": "^1.108.2",
+    "stylelint": "^18.1.0",
+    "stylelint-config-standard-scss": "^18.0.0"
   }
 }

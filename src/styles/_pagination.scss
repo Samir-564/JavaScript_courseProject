@@ -1,0 +1,21 @@
+@use "variables" as *;
+@use "placeholders";
+
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-sm;
+  justify-content: center;
+  margin-top: $space-lg;
+
+  &__button {
+    @extend %button;
+
+    min-width: 40px;
+
+    &--active {
+      background: $color-primary;
+      color: $color-surface;
+    }
+  }
+}

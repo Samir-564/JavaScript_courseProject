@@ -1,0 +1,33 @@
+@use "variables" as *;
+
+.toolbar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: $space-md;
+  margin-bottom: $space-md;
+
+  &__count {
+    margin: 0 0 $space-md;
+    color: $color-muted;
+  }
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: $space-xs;
+
+  &__label {
+    color: $color-muted;
+    font-size: 0.85rem;
+  }
+
+  &__input {
+    min-width: 0;
+    padding: $space-sm;
+    border: 1px solid $color-border;
+    border-radius: $radius;
+    background: $color-surface;
+    font: inherit;
+  }
+}

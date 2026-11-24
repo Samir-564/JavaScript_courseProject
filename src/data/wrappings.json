@@ -1,0 +1,7 @@
+[
+  { "id": "none", "name": "No wrapping", "price": 0 },
+  { "id": "paper", "name": "Paper", "price": 1.5 },
+  { "id": "kraft", "name": "Kraft paper", "price": 2 },
+  { "id": "fabric", "name": "Fabric and ribbon", "price": 3.5 },
+  { "id": "box", "name": "Gift box", "price": 6 }
+]

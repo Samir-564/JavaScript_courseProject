@@ -1,0 +1,18 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.message {
+  padding: $space-md;
+  border-radius: $radius;
+
+  &--error {
+    border: 1px solid $color-error;
+    background: $color-error-bg;
+    color: $color-error;
+  }
+
+  &--empty {
+    color: $color-muted;
+    text-align: center;
+  }
+}

@@ -1,0 +1,22 @@
+@use "variables" as *;
+
+%button {
+  display: inline-block;
+  padding: $space-sm $space-md;
+  border: 1px solid $color-primary;
+  border-radius: $radius;
+  background: $color-surface;
+  color: $color-primary;
+  font: inherit;
+  cursor: pointer;
+
+  &:hover:not(:disabled) {
+    background: $color-primary;
+    color: $color-surface;
+  }
+
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}

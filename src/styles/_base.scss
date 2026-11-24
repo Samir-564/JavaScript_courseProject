@@ -1,0 +1,46 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow-x: hidden;
+  background: $color-bg;
+  color: $color-text;
+  font-family: $font-main;
+  line-height: 1.5;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: $color-primary;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 $space-md;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0 0 $space-md;
+}
+
+:focus-visible {
+  @include focus-ring;
+}

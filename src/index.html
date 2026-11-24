@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloom House - Home</title>
+    <link rel="stylesheet" href="dist/style.css">
+    <link rel="stylesheet" href="dist/mobile.css">
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body class="page" data-page="home">
+    <header class="header">
+      <div class="slider" id="slider"></div>
+      <div class="header__bar">
+        <a class="header__logo" href="index.html">Bloom House</a>
+        <button class="header__burger" id="burger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">&#9776;</button>
+        <nav class="nav" id="main-nav" aria-label="Main"></nav>
+      </div>
+    </header>
+    <main class="main">
+      <nav class="breadcrumbs" id="breadcrumbs" aria-label="Breadcrumb"></nav>
+      <div class="content" id="content">
+        <article class="about" id="about"></article>
+        <section aria-labelledby="featured-title">
+          <h2 id="featured-title">Popular bouquets</h2>
+          <div class="card-grid" id="featured"></div>
+        </section>
+      </div>
+    </main>
+    <footer class="footer" id="footer"></footer>
+  </body>
+</html>

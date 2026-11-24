@@ -1,0 +1,66 @@
+[
+  {
+    "id": "romance",
+    "name": "Romance",
+    "description": "Red roses with gypsophila in kraft paper.",
+    "composition": "11 red roses, 3 gypsophila",
+    "price": 38,
+    "image": "images/bouquets/romance.jpg"
+  },
+  {
+    "id": "spring-morning",
+    "name": "Spring Morning",
+    "description": "Fresh tulips in soft colors.",
+    "composition": "15 tulips, 2 eucalyptus",
+    "price": 32,
+    "image": "images/bouquets/spring-morning.jpg"
+  },
+  {
+    "id": "sunny-day",
+    "name": "Sunny Day",
+    "description": "Bright sunflowers and daisies.",
+    "composition": "5 sunflowers, 8 daisies, 2 ferns",
+    "price": 29,
+    "image": "images/bouquets/sunny-day.jpg"
+  },
+  {
+    "id": "white-cloud",
+    "name": "White Cloud",
+    "description": "White lilies and roses, calm and clean.",
+    "composition": "5 white lilies, 7 white roses, 3 ruscus",
+    "price": 45,
+    "image": "images/bouquets/white-cloud.jpg"
+  },
+  {
+    "id": "lavender-field",
+    "name": "Lavender Field",
+    "description": "Lavender and cornflowers with a soft scent.",
+    "composition": "10 lavender, 8 cornflowers, 2 eucalyptus",
+    "price": 27,
+    "image": "images/bouquets/lavender-field.jpg"
+  },
+  {
+    "id": "peony-dream",
+    "name": "Peony Dream",
+    "description": "Large pink peonies in a gift box.",
+    "composition": "9 peonies, 3 ruscus",
+    "price": 62,
+    "image": "images/bouquets/peony-dream.jpg"
+  },
+  {
+    "id": "orchid-luxury",
+    "name": "Orchid Luxury",
+    "description": "Purple orchids in a designer style.",
+    "composition": "7 orchids, 3 hydrangeas, 2 ferns",
+    "price": 74,
+    "image": "images/bouquets/orchid-luxury.jpg"
+  },
+  {
+    "id": "garden-mix",
+    "name": "Garden Mix",
+    "description": "A colorful mix of garden flowers.",
+    "composition": "4 pink roses, 4 yellow tulips, 5 daisies, 3 carnations",
+    "price": 34,
+    "image": "images/bouquets/garden-mix.jpg"
+  }
+]
